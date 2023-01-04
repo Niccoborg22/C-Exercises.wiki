@@ -3,3 +3,4 @@ While working in CodeAcademy on the skill path called _"Build Web Apps with ASP.
 Each exercise will have a folder dedicated to it. The exercises were done in the following order, the difficulty increases as the skill path goes on: 
 1. ASCII art - creation of some simple ASCII art with C# code
 2. Mad Lips - creation of a funny story with the help of user input
+3. Money Maker - a program that helps finding the minimum amount of coins for a problem
